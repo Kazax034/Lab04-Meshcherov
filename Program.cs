@@ -1,14 +1,39 @@
-﻿int age = 16;
-double height = 1.4;
+﻿
+Console.Write("Введите свой возраст: ");
+int age = Convert.ToInt32(Console.ReadLine());
 
-bool hasAdult = true;
-
-if ((age >= 14 && height >= 1.5) ||
-    (height < 1.5 && hasAdult)) {
-    Console.WriteLine("Можно кататься");
-} else {
-    Console.WriteLine("Пока нельзя");
+if (age >= 18)
+{
+    Console.WriteLine("Доступ разрешён");
+}
+else
+{
+    Console.WriteLine("Доступ запрещён");
 }
 
+
+Console.Write("Введите номер месяца (1-12): ");
+int month = Convert.ToInt32(Console.ReadLine());
+
+if (month == 12 || month == 1 || month == 2)
+{
+    Console.WriteLine("Зима");
+}
+else if (month >= 3 && month <= 5)
+{
+    Console.WriteLine("Весна");
+}
+else if (month >= 6 && month <= 8)
+{
+    Console.WriteLine("Лето");
+}
+else if (month >= 9 && month <= 11)
+{
+    Console.WriteLine("Осень");
+}
+else
+{
+    Console.WriteLine("Неверный месяц");
+}
 
 
